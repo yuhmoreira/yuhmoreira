@@ -1,22 +1,62 @@
-<p align="center">
-<img src="/ml_algorithms_animation3.gif" width="700" height="300" />
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/models-still.png">
+  <img alt="Rogerson Moreira. Finance professional: FP&A, controllership and data science. Six stained-glass windows show models learning: linear regression, k-means, gradient boosting, neural network, forecast and decision tree." src="assets/models.gif" width="100%">
+</picture>
 
-## 💫 About Me:
-Hi there! 👋  <br><br>I'm Rogerson Moreira, but you can call me Roger 😊.  <br><br>🤿 I'm passionate about diving into data 📊 and transforming it into insightful information 💡.  <br><br>With a strong analytical background as a senior finance professional 💼, I was fascinated by the extraordinary capacity of statistical models 🔮 to preview the future — and that led me to transition my career into Data Science. Since developing my first project 📈, I can’t imagine doing anything else other than learning and working with data and machine learning 🤖.  <br><br>Feel free to explore my GitHub projects 📂 and connect with me! 🚀<br><br>  
+I'm a finance professional in FP&A and controllership, based in Curitiba, Brazil. I use statistics and machine learning on the questions finance teams deal with: how much will sell, which customers to keep, where each invoice goes and what each decision is worth.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/rogerson-yuri-m-a722b867/) <br><br>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rogerson_Moreira-9c1c24?style=for-the-badge&labelColor=10141d)](https://www.linkedin.com/in/rogerson-moreira/)
+[![Kaggle dataset](https://img.shields.io/badge/Kaggle-My_invoice_dataset-9c1c24?style=for-the-badge&labelColor=10141d&logo=kaggle&logoColor=d2a857)](https://www.kaggle.com/datasets/moreirarogerson/accounting-classification-suppliers-purchases/)
 
-## 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=flat&logo=r&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat&logo=microsoft%20sql%20server&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)<br><br>
+## Projects
 
-## 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=yuhmoreira&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=yuhmoreira&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=yuhmoreira&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/yuhmoreira/sales-forecast-pyspark"><img alt="Sales forecast. Average error: model 89.2, moving averages 100.1 and 101.8." src="assets/sales.png"></a>
+<p><b>How much will each product sell in the next 4 weeks?</b></p>
+<p>The error is 12% lower than a moving average, on over 1 million rows of real sales.</p>
+<p><sub>PySpark, gradient boosting</sub></p>
+<p><a href="https://github.com/yuhmoreira/sales-forecast-pyspark">Open project</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/yuhmoreira/Invoices-Account-Classification"><img alt="Invoice classification. 51 test items, one of them wrong." src="assets/invoices.png"></a>
+<p><b>Which account does this invoice item belong to?</b></p>
+<p>50 of 51 original test items right, and doubtful cases go to a person. Simulated invoices.</p>
+<p><sub>Text features, scikit-learn, confidence cut-off</sub></p>
+<p><a href="https://github.com/yuhmoreira/Invoices-Account-Classification">Open project</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/yuhmoreira/Gym-Churn-Prediction-Cost-Sensitivity-Analysis"><img alt="Gym churn. Savings grow from 0% to 52% as the offer works more often." src="assets/churn.png"></a>
+<p><b>Who is worth a retention offer?</b></p>
+<p>The offer matters more than the model: savings go from 0% to 52% depending on how often it works.</p>
+<p><sub>Logistic regression, cost analysis</sub></p>
+<p><a href="https://github.com/yuhmoreira/Gym-Churn-Prediction-Cost-Sensitivity-Analysis">Open project</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/yuhmoreira/housing-correspondence-analysis"><img alt="Housing profiles. Median price in millions: 3.7, 5.0 and 6.6." src="assets/housing.png"></a>
+<p><b>Which features come with a higher price?</b></p>
+<p>Size is not everything: with almost the same area, complete houses cost 33% more than simple ones.</p>
+<p><sub>Correspondence analysis, clusters, regression</sub></p>
+<p><a href="https://github.com/yuhmoreira/housing-correspondence-analysis">Open project</a></p>
+</td>
+</tr>
+</table>
 
----
-[![](https://visitcount.itsvg.in/api?id=yuhmoreira&icon=0&color=0)](https://visitcount.itsvg.in)
+## Tools
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![Python](https://img.shields.io/badge/Python-10141d?style=flat-square&logo=python&logoColor=d2a857)
+![R](https://img.shields.io/badge/R-10141d?style=flat-square&logo=r&logoColor=d2a857)
+![SQL Server](https://img.shields.io/badge/SQL_Server-10141d?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-10141d?style=flat-square&logo=sqlite&logoColor=d2a857)
+![pandas](https://img.shields.io/badge/pandas-10141d?style=flat-square&logo=pandas&logoColor=d2a857)
+![NumPy](https://img.shields.io/badge/NumPy-10141d?style=flat-square&logo=numpy&logoColor=d2a857)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-10141d?style=flat-square&logo=scikitlearn&logoColor=d2a857)
+![PySpark](https://img.shields.io/badge/PySpark-10141d?style=flat-square&logo=apachespark&logoColor=d2a857)
+![Git](https://img.shields.io/badge/Git-10141d?style=flat-square&logo=git&logoColor=d2a857)
+
+## Beyond the numbers
+
+I enjoy all things geek, reading philosophy and classic literature, and games like *Bloodborne* and *Dark Souls*. That explains the moon and the gothic windows at the top of this page.
