@@ -5,6 +5,7 @@
 
 I'm a finance professional in FP&A and controllership, based in Curitiba, Brazil. I use statistics and machine learning on the questions finance teams deal with: how much will sell, which customers to keep, where each invoice goes and what each decision is worth.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-yuhmoreira.github.io-9c1c24?style=for-the-badge&labelColor=10141d)](https://yuhmoreira.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rogerson_Moreira-9c1c24?style=for-the-badge&labelColor=10141d)](https://www.linkedin.com/in/rogerson-moreira/)
 [![Kaggle dataset](https://img.shields.io/badge/Kaggle-My_invoice_dataset-9c1c24?style=for-the-badge&labelColor=10141d&logo=kaggle&logoColor=d2a857)](https://www.kaggle.com/datasets/moreirarogerson/accounting-classification-suppliers-purchases/)
 
