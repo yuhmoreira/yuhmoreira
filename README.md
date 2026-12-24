@@ -14,12 +14,21 @@ I'm a finance professional in FP&A and controllership, based in Curitiba, Brazil
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/yuhmoreira/cash-forecast-receivables"><img alt="Cash forecast. Error of the weekly forecast: model 4%, collection curve 9%, due date rule 24%." src="assets/cash.png"></a>
+<p><b>How much cash will arrive, and on which day?</b></p>
+<p>The error by week falls from 24% to 4%, compared with expecting every payment on the due date.</p>
+<p><sub>Survival analysis, gradient boosting, forecast ranges</sub></p>
+<p><a href="https://github.com/yuhmoreira/cash-forecast-receivables">Open project</a></p>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/yuhmoreira/sales-forecast-pyspark"><img alt="Sales forecast. Average error: model 89.2, moving averages 100.1 and 101.8." src="assets/sales.png"></a>
 <p><b>How much will each product sell in the next 4 weeks?</b></p>
 <p>The error is 12% lower than a moving average, on over 1 million rows of real sales.</p>
 <p><sub>PySpark, gradient boosting</sub></p>
 <p><a href="https://github.com/yuhmoreira/sales-forecast-pyspark">Open project</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/yuhmoreira/Invoices-Account-Classification"><img alt="Invoice classification. 51 test items, one of them wrong." src="assets/invoices.png"></a>
 <p><b>Which account does this invoice item belong to?</b></p>
@@ -27,8 +36,6 @@ I'm a finance professional in FP&A and controllership, based in Curitiba, Brazil
 <p><sub>Text features, scikit-learn, confidence cut-off</sub></p>
 <p><a href="https://github.com/yuhmoreira/Invoices-Account-Classification">Open project</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/yuhmoreira/Gym-Churn-Prediction-Cost-Sensitivity-Analysis"><img alt="Gym churn. Savings grow from 0% to 52% as the offer works more often." src="assets/churn.png"></a>
 <p><b>Who is worth a retention offer?</b></p>
@@ -36,6 +43,8 @@ I'm a finance professional in FP&A and controllership, based in Curitiba, Brazil
 <p><sub>Logistic regression, cost analysis</sub></p>
 <p><a href="https://github.com/yuhmoreira/Gym-Churn-Prediction-Cost-Sensitivity-Analysis">Open project</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/yuhmoreira/housing-correspondence-analysis"><img alt="Housing profiles. Median price in millions: 3.7, 5.0 and 6.6." src="assets/housing.png"></a>
 <p><b>Which features come with a higher price?</b></p>
